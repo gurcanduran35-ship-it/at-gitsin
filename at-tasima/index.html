@@ -3,13 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>At Taşıma ve At Nakliyesi — Ücretsiz İlan, Teklif Al | At Gitsin</title>
-<meta name="description" content="At Gitsin ile atınızı Türkiye'nin her yerine ve yurt dışına güvenle taşıtın. Ücretsiz ilan verin, at nakliyecilerinden teklif alın, karşılaştırın ve anlaşın. Boş araç ve dönüş yükü ilanları.">
-<meta name="keywords" content="at taşıma, at nakliyesi, at nakliyeci, at taşıma ücreti, at taşıma aracı, yarış atı taşıma, at kamyonu, at römorku, İstanbul at taşıma, İzmir at taşıma, Ankara at taşıma, yurt dışı at taşıma">
+<title>At Taşıma ve At Nakliyesi: Ücretsiz İlan | At Gitsin</title>
+<meta name="description" content="Atınızı Türkiye'nin her yerine ve yurt dışına taşıtın. Ücretsiz ilan verin, at nakliyecilerinden teklif alın, karşılaştırıp anlaşın.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://atgitsin.com.tr/at-tasima/">
   <link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-tasima/">
-  <link rel="alternate" hreflang="en" href="https://horseonboard.com/en/">
+  <link rel="alternate" hreflang="en" href="https://horseonboard.com/">
   <link rel="alternate" hreflang="de" href="https://horseonboard.com/de/">
   <link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/">
   <link rel="alternate" hreflang="es" href="https://horseonboard.com/es/">
@@ -17,12 +16,12 @@
   <link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/">
   <link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/">
   <link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/">
-  <link rel="alternate" hreflang="x-default" href="https://horseonboard.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://horseonboard.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="At Gitsin">
 <meta property="og:url" content="https://atgitsin.com.tr/at-tasima/">
-<meta property="og:title" content="At Taşıma ve At Nakliyesi — Ücretsiz İlan, Teklif Al | At Gitsin">
-<meta property="og:description" content="At Gitsin ile atınızı Türkiye'nin her yerine ve yurt dışına güvenle taşıtın. Ücretsiz ilan verin, at nakliyecilerinden teklif alın, karşılaştırın ve anlaşın. Boş araç ve dönüş yükü ilanları.">
+<meta property="og:title" content="At Taşıma ve At Nakliyesi: Ücretsiz İlan | At Gitsin">
+<meta property="og:description" content="Atınızı Türkiye'nin her yerine ve yurt dışına taşıtın. Ücretsiz ilan verin, at nakliyecilerinden teklif alın, karşılaştırıp anlaşın.">
 <meta property="og:image" content="https://atgitsin.com.tr/icons/Icon-512.png">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary">
@@ -30,6 +29,7 @@
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/icons/Icon-192.png">
 <link rel="manifest" href="/manifest.json">
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -67,8 +67,8 @@
       "@type": "WebPage",
       "@id": "https://atgitsin.com.tr/at-tasima/#page",
       "url": "https://atgitsin.com.tr/at-tasima/",
-      "name": "At Taşıma ve At Nakliyesi — Ücretsiz İlan, Teklif Al | At Gitsin",
-      "description": "At Gitsin ile atınızı Türkiye'nin her yerine ve yurt dışına güvenle taşıtın. Ücretsiz ilan verin, at nakliyecilerinden teklif alın, karşılaştırın ve anlaşın. Boş araç ve dönüş yükü ilanları.",
+      "name": "At Taşıma ve At Nakliyesi: Ücretsiz İlan | At Gitsin",
+      "description": "Atınızı Türkiye'nin her yerine ve yurt dışına taşıtın. Ücretsiz ilan verin, at nakliyecilerinden teklif alın, karşılaştırıp anlaşın.",
       "inLanguage": "tr",
       "isPartOf": {
         "@id": "https://atgitsin.com.tr/#website"
@@ -226,8 +226,20 @@
   .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
   header { border-bottom:1px solid var(--border); background:#0B1622; }
   header .wrap { display:flex; align-items:center; gap:12px; padding-top:12px; padding-bottom:12px; flex-wrap:wrap; }
+  header .logo { display:flex; align-items:center; gap:10px; text-decoration:none; }
   header img { width:42px; height:42px; border-radius:11px; }
-  header .brand { color:var(--text); text-decoration:none; font-weight:900; letter-spacing:.06em; font-size:18px; text-transform:uppercase; }
+  header .brand { color:var(--text); font-weight:900; letter-spacing:.06em; font-size:18px; text-transform:uppercase; }
+  header nav { display:flex; align-items:center; gap:16px; flex-wrap:wrap; font-size:15px; }
+  header nav > a { color:#C9D6E3; text-decoration:none; font-weight:600; }
+  header nav > a:hover, header nav > a:focus { color:#fff; text-decoration:underline; }
+  .lang { position:relative; }
+  .lang summary { cursor:pointer; color:#C9D6E3; font-weight:600; list-style:none; padding:4px 10px; border:1px solid var(--border); border-radius:16px; }
+  .lang summary::-webkit-details-marker { display:none; }
+  .lang summary::before { content:"🌐 "; }
+  .lang div { position:absolute; right:0; top:110%; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:6px; display:grid; min-width:150px; z-index:5; }
+  .lang div a { color:var(--text); text-decoration:none; padding:6px 10px; border-radius:8px; }
+  .lang div a:hover, .lang div a:focus { background:rgba(255,255,255,.08); }
+  @media (max-width:640px) { header nav > a { display:none; } }
   header .open { margin-left:auto; background:var(--accent); color:#fff; text-decoration:none; font-weight:800; padding:9px 16px; border-radius:22px; font-size:15px; }
   .hero { padding:46px 0 26px; }
   h1 { font-size:clamp(28px,5vw,42px); line-height:1.15; margin:0 0 16px; }
@@ -248,13 +260,19 @@
   .faq p { margin:0; color:#C9D6E3; }
   .langs { color:var(--muted); font-size:15px; line-height:2; }
   .langs a { color:var(--steel); text-decoration:none; font-weight:600; }
-  footer { margin-top:50px; border-top:1px solid var(--border); padding:22px 0 44px; color:var(--muted); font-size:14px; }
+  footer { margin-top:50px; border-top:1px solid var(--border); padding:22px 0 44px; color:var(--muted); font-size:15px; }
+  footer h2 { font-size:20px; margin:0 0 10px; }
+  footer p { margin:0 0 10px; }
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <img src="/icons/Icon-192.png" alt="At Gitsin" width="42" height="42">
-  <a class="brand" href="/">At Gitsin</a>
+  <a class="logo" href="/at-tasima/"><img src="/icons/Icon-192.png" alt="" width="42" height="42"><span class="brand">At Gitsin</span></a>
+  <nav aria-label="Ana menü">
+    <a href="#how">Nasıl çalışır?</a>
+    <a href="#faq">Sık sorulan sorular</a>
+    <a href="#contact">İletişim</a>
+  </nav>
   <a class="open" href="/">Uygulamayı aç</a>
 </div></header>
 <main class="wrap">
@@ -267,7 +285,7 @@
     </div>
   </section>
 
-  <h2>Nasıl çalışır?</h2>
+  <h2 id="how">Nasıl çalışır?</h2>
   <ol class="steps">
     <li><h3>İlan verin</h3><p>Nereden nereye, kaç at ve ne zaman taşınacağını yazın. Sesle de ilan verebilirsiniz. İlan vermek ücretsizdir.</p></li>
     <li><h3>Teklifleri karşılaştırın</h3><p>At nakliyecileri fiyat teklifi gönderir. Araç fotoğraflarını, puanlarını ve yorumlarını görerek seçim yapın.</p></li>
@@ -284,7 +302,7 @@
     <div class="card"><h3>Yol yardımı</h3><p>Yolda kalan at nakliyecileri yakındaki sürücülerden yardım isteyebilir.</p></div>
   </div>
 
-  <h2>Sık sorulan sorular</h2>
+  <h2 id="faq">Sık sorulan sorular</h2>
   <div class="faq">
     <h3>At Gitsin nedir?</h3>
     <p>At Gitsin, at sahipleri ile at nakliyecilerini buluşturan ücretsiz bir ilan ve teklif platformudur. Taşınacak at ilanı, boş araç ilanı ve boş yer ilanı verilebilir; nakliyeciler fiyat teklifi gönderir.</p>
@@ -304,13 +322,15 @@
     <a class="btn primary" href="/">Ücretsiz ilan ver</a>
   </div>
 
-  <h2>Diğer diller</h2>
-  <p class="langs"><b>Türkçe</b> · <a href="https://horseonboard.com/en/" hreflang="en" lang="en">English</a> · <a href="https://horseonboard.com/de/" hreflang="de" lang="de">Deutsch</a> · <a href="https://horseonboard.com/fr/" hreflang="fr" lang="fr">Français</a> · <a href="https://horseonboard.com/es/" hreflang="es" lang="es">Español</a> · <a href="https://horseonboard.com/it/" hreflang="it" lang="it">Italiano</a> · <a href="https://horseonboard.com/nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="https://horseonboard.com/ru/" hreflang="ru" lang="ru">Русский</a> · <a href="https://horseonboard.com/ar/" hreflang="ar" lang="ar">العربية</a></p>
 </main>
-<footer><div class="wrap">
-  © 2026 VGA Lojistik İTH. İHR. LTD. ŞTİ. — At Gitsin ·
-  <a href="/gizlilik/">Gizlilik Politikası</a> · <a href="/kosullar/">Kullanım Koşulları</a> ·
-  <a href="mailto:destek@atgitsin.com.tr">destek@atgitsin.com.tr</a>
+<footer id="contact"><div class="wrap">
+  <h2>İletişim</h2>
+  <p><strong>At Gitsin</strong> — VGA Lojistik İthalat İhracat Ltd. Şti.<br>
+  Modeka İş Merkezi, Yeşillik Cad. No: 228-230, Kat: 4, No: 416, Karabağlar / İzmir, Türkiye<br>
+  <a href="mailto:destek@atgitsin.com.tr">destek@atgitsin.com.tr</a></p>
+  <p><a href="/gizlilik/">Gizlilik Politikası</a> · <a href="/kosullar/">Kullanım Koşulları</a></p>
+  <p>Uluslararası: <a href="https://horseonboard.com/" hreflang="en">Horse On Board (horseonboard.com)</a></p>
+  <p>© 2026 VGA Lojistik İthalat İhracat Ltd. Şti.</p>
 </div></footer>
 </body>
 </html>

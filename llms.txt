@@ -1,11 +1,11 @@
 # At Gitsin
 
-> At Gitsin ile atınızı Türkiye'nin her yerine ve yurt dışına güvenle taşıtın. Ücretsiz ilan verin, at nakliyecilerinden teklif alın, karşılaştırın ve anlaşın. Boş araç ve dönüş yükü ilanları.
+> Atınızı Türkiye'nin her yerine ve yurt dışına taşıtın. Ücretsiz ilan verin, at nakliyecilerinden teklif alın, karşılaştırıp anlaşın.
 
 At Gitsin (atgitsin.com.tr) Türkiye'nin at taşıma ilan platformudur; uluslararası kardeş markası Horse On Board (horseonboard.com) ile aynı altyapıyı ve aynı ilanları paylaşır. İşleten: VGA Lojistik İthalat İhracat Ltd. Şti., İzmir. Ücretsizdir, komisyon yoktur. İletişim: destek@atgitsin.com.tr
 
 ## Sayfalar
-- [At taşıma ve at nakliyesi için ücretsiz ilan platformu](https://atgitsin.com.tr/at-tasima/): At Gitsin ile atınızı Türkiye'nin her yerine ve yurt dışına güvenle taşıtın. Ücretsiz ilan verin, at nakliyecilerinden teklif alın, karşılaştırın ve anlaşın. Boş araç ve dönüş yükü ilanları.
+- [At taşıma ve at nakliyesi için ücretsiz ilan platformu](https://atgitsin.com.tr/at-tasima/): Atınızı Türkiye'nin her yerine ve yurt dışına taşıtın. Ücretsiz ilan verin, at nakliyecilerinden teklif alın, karşılaştırıp anlaşın.
 - [Uygulama](https://atgitsin.com.tr/): İlan ver, teklif al ve karşılaştır
 
 ## Sık sorulan sorular
@@ -29,4 +29,4 @@ Hayır. Numaranız sadece teklifiniz ya da ilanınız kabul edildikten sonra anl
 At Gitsin telefona uygulama olarak yüklenebilir: sitede "Yükle" düğmesine dokunun. Android'de tek dokunuşla, iPhone'da Safari'den "Ana Ekrana Ekle" ile kurulur.
 
 ## İlgili
-- [Horse On Board (uluslararası, 8 dil)](https://horseonboard.com/en/)
+- [Horse On Board (uluslararası, 8 dil)](https://horseonboard.com/)
