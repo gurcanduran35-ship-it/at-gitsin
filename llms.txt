@@ -7,6 +7,9 @@ At Gitsin (atgitsin.com.tr) Türkiye'nin at taşıma ilan platformudur; uluslara
 ## Sayfalar
 - [At taşıma ve at nakliyesi için ücretsiz ilan platformu](https://atgitsin.com.tr/at-tasima/): Atınızı Türkiye'nin her yerine ve yurt dışına taşıtın. Ücretsiz ilan verin, at nakliyecilerinden teklif alın, karşılaştırıp anlaşın.
 - [Uygulama](https://atgitsin.com.tr/): İlan ver, teklif al ve karşılaştır
+- [At Gitsin hakkında](https://atgitsin.com.tr/hakkimizda/): At Gitsin, at sahiplerini at nakliyecileriyle buluşturan ücretsiz bir platformdur. İzmir'deki VGA Lojistik tarafından işletilir.
+- [İletişim](https://atgitsin.com.tr/iletisim/): İlan, hesap veya kişisel verileriniz hakkında sorunuz mu var? destek@atgitsin.com.tr adresine yazın. VGA Lojistik, İzmir şirket bilgileri.
+- [Çerez Politikası](https://atgitsin.com.tr/cerez-politikasi/): At Gitsin hangi çerezleri ve tarayıcı kayıtlarını neden kullanır, seçiminizi nasıl değiştirirsiniz? İstatistik çerezleri sadece onayınızla.
 
 ## Sık sorulan sorular
 

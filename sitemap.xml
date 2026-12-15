@@ -3,14 +3,10 @@
   <url>
     <loc>https://atgitsin.com.tr/</loc>
     <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://atgitsin.com.tr/at-tasima/</loc>
     <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-tasima/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/"/>
@@ -23,21 +19,57 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/"/>
   </url>
   <url>
-    <loc>https://atgitsin.com.tr/gizlilik/</loc>
+    <loc>https://atgitsin.com.tr/hakkimizda/</loc>
     <lastmod>2026-12-15</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/hakkimizda/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://horseonboard.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://horseonboard.com/it/about/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/about/"/>
+  </url>
+  <url>
+    <loc>https://atgitsin.com.tr/iletisim/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/iletisim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://horseonboard.com/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://horseonboard.com/it/contact/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/contact/"/>
+  </url>
+  <url>
+    <loc>https://atgitsin.com.tr/cerez-politikasi/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/cerez-politikasi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://horseonboard.com/es/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://horseonboard.com/it/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/cookies/"/>
+  </url>
+  <url>
+    <loc>https://atgitsin.com.tr/gizlilik/</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://atgitsin.com.tr/kosullar/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://atgitsin.com.tr/kur/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <lastmod>2026-10-05</lastmod>
   </url>
 </urlset>
