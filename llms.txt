@@ -7,11 +7,28 @@ At Gitsin (atgitsin.com.tr) Türkiye'nin at taşıma ilan platformudur; uluslara
 ## Sayfalar
 - [At taşıma ve at nakliyesi için ücretsiz ilan platformu](https://atgitsin.com.tr/at-tasima/): Atınızı Türkiye'nin her yerine ve yurt dışına taşıtın. Ücretsiz ilan verin, at nakliyecilerinden teklif alın, karşılaştırıp anlaşın.
 - [Uygulama](https://atgitsin.com.tr/): İlan ver, teklif al ve karşılaştır
+- [At nakliyesi ne kadar tutar?](https://atgitsin.com.tr/at-nakliyesi-fiyatlari/): At taşıma fiyatını mesafe, at sayısı, araç tipi ve tarih belirler. Fiyatı neler artırır, nasıl düşürülür, anlaşmadan önce neler sorulur?
+- [İzmir – İstanbul at nakliyesi](https://atgitsin.com.tr/at-nakliyesi/izmir-istanbul/): İzmir'den İstanbul'a at taşıtmak için ücretsiz ilan verin, nakliyecilerden teklif alın. Yol, belgeler ve fiyatı etkileyenler bu sayfada.
+- [Ankara – İstanbul at nakliyesi](https://atgitsin.com.tr/at-nakliyesi/ankara-istanbul/): Ankara'dan İstanbul'a at taşıtmak için ücretsiz ilan verin, nakliyeci tekliflerini karşılaştırın. Yol, belgeler ve sık sorulan sorular.
+- [Bursa – İzmir at nakliyesi](https://atgitsin.com.tr/at-nakliyesi/bursa-izmir/): Bursa'dan İzmir'e at taşıtmak için ücretsiz ilan verin, nakliyecilerden fiyat teklifi alın. Yol, belgeler ve sık sorulan sorular bu sayfada.
+- [Şanlıurfa – İstanbul at nakliyesi](https://atgitsin.com.tr/at-nakliyesi/sanliurfa-istanbul/): Şanlıurfa'dan İstanbul'a at taşıtmak için ücretsiz ilan verin, teklifleri karşılaştırın. Uzun yolda mola, belgeler ve fiyat hakkında bilgi.
 - [At Gitsin hakkında](https://atgitsin.com.tr/hakkimizda/): At Gitsin, at sahiplerini at nakliyecileriyle buluşturan ücretsiz bir platformdur. İzmir'deki VGA Lojistik tarafından işletilir.
 - [İletişim](https://atgitsin.com.tr/iletisim/): İlan, hesap veya kişisel verileriniz hakkında sorunuz mu var? destek@atgitsin.com.tr adresine yazın. VGA Lojistik, İzmir şirket bilgileri.
 - [Çerez Politikası](https://atgitsin.com.tr/cerez-politikasi/): At Gitsin hangi çerezleri ve tarayıcı kayıtlarını neden kullanır, seçiminizi nasıl değiştirirsiniz? İstatistik çerezleri sadece onayınızla.
 
 ## Sık sorulan sorular
+
+### At nakliyesi ne kadar tutar?
+At nakliyesinin sabit bir fiyatı yoktur; ücreti en çok mesafe, taşınacak at sayısı ve aracın zaten o yöne gidip gitmediği belirler. Dönüş yolundaki boş bir yer, sadece sizin için yola çıkan araçtan genellikle daha uygundur. Gerçek fiyatı öğrenmenin en kısa yolu, güzergâhınızı yazıp birkaç nakliyeciden teklif almaktır.
+
+### Neden ortalama bir fiyat yazmıyorsunuz?
+Çünkü yanıltıcı olur. Aynı güzergâhta bile aracın doluluğu, tarih ve at sayısı fiyatı çok değiştirir. At Gitsin'de fiyatı nakliyeci belirler ve teklifinde size yazar.
+
+### Fiyat at başına mı, araç başına mı?
+İkisi de olabilir. Ortak taşımada genellikle at başına, aracı tek başınıza tutuyorsanız araç başına fiyat verilir. Teklifi kabul etmeden önce hangisi olduğunu sorun.
+
+### At Gitsin fiyata komisyon ekliyor mu?
+Hayır. İlan vermek ve teklif almak ücretsizdir, komisyon yoktur. Ödemeyi doğrudan nakliyeciye yaparsınız.
 
 ### At Gitsin nedir?
 At Gitsin, at sahipleri ile at nakliyecilerini buluşturan ücretsiz bir ilan ve teklif platformudur. Taşınacak at ilanı, boş araç ilanı ve boş yer ilanı verilebilir; nakliyeciler fiyat teklifi gönderir.

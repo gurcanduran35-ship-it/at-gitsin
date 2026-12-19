@@ -119,6 +119,17 @@
   }
 
   window.agCookieSettings = show;
+
+  // Ölçüm olayları: sadece "Kabul et" denmişse gönderilir (izinden önceki tıklamalar kaydedilmez, sonradan da gönderilmez)
+  window.agTrack = function (name, params) {
+    if (getChoice() === 'granted') gtag('event', name, params || {});
+  };
+  // Tanıtım sayfalarındaki iki ana düğme (?ac=ilan → at sahibi, ?ac=yuk → nakliyeci)
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest && e.target.closest('a[href*="ac="]');
+    var m = a && /[?&]ac=(ilan|yuk)/.exec(a.getAttribute('href'));
+    if (m) window.agTrack('cta_click', { cta: m[1] === 'ilan' ? 'owner' : 'carrier' });
+  });
   if (!getChoice()) {
     if (document.body) show();
     else document.addEventListener('DOMContentLoaded', show);

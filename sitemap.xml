@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://atgitsin.com.tr/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://atgitsin.com.tr/at-tasima/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-tasima/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/"/>
@@ -19,8 +19,38 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/"/>
   </url>
   <url>
+    <loc>https://atgitsin.com.tr/at-nakliyesi-fiyatlari/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-nakliyesi-fiyatlari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/horse-transport-cost/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/pferdetransport-kosten/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/prix-transport-cheval/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://horseonboard.com/es/precio-transporte-caballos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://horseonboard.com/it/costo-trasporto-cavalli/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/paardentransport-kosten/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/horse-transport-cost/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/horse-transport-cost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/horse-transport-cost/"/>
+  </url>
+  <url>
+    <loc>https://atgitsin.com.tr/at-nakliyesi/izmir-istanbul/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://atgitsin.com.tr/at-nakliyesi/ankara-istanbul/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://atgitsin.com.tr/at-nakliyesi/bursa-izmir/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://atgitsin.com.tr/at-nakliyesi/sanliurfa-istanbul/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://atgitsin.com.tr/hakkimizda/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/hakkimizda/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/about/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/about/"/>
@@ -34,7 +64,7 @@
   </url>
   <url>
     <loc>https://atgitsin.com.tr/iletisim/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/iletisim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/contact/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/contact/"/>
@@ -48,7 +78,7 @@
   </url>
   <url>
     <loc>https://atgitsin.com.tr/cerez-politikasi/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/cerez-politikasi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/cookies/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/cookies/"/>
@@ -62,7 +92,7 @@
   </url>
   <url>
     <loc>https://atgitsin.com.tr/gizlilik/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://atgitsin.com.tr/kosullar/</loc>
